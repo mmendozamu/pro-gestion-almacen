@@ -58,6 +58,8 @@ Este repositorio muestra el producto. El código fuente es privado.
 
 También existe [Pro Gestión Café](https://mmendozamu.github.io/proyectos/pro-gestion-cafe/), para cafeterías.
 
+[Ver todos mis proyectos en video](https://mmendozamu.github.io/proyectos/).
+
 ## Contacto
 
 Marcelo Mendoza, Región del Biobío, Chile. [WhatsApp](https://wa.me/56910213406) | [Página](https://mmendozamu.github.io/) | [LinkedIn](https://www.linkedin.com/in/mendozamarcelo)
